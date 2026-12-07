@@ -18,10 +18,10 @@
     "url": "git+ssh://git@github.com/hmcts/rse-ccd-diff.git"
   },
   "dependencies": {
-    "glob": "^11.0.3"
+    "glob": "^15.0.2"
   },
   "devDependencies": {
-    "eslint": "^8.20.0"
+    "eslint": "^10.16.0"
   },
   "engines": {
     "node": ">=16.0.0"
